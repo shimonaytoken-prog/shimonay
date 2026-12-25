@@ -209,6 +209,56 @@ header p{ color:var(--gold-dim); font-size:clamp(15px,2.5vw,21px); letter-spacin
 .card p{ color:#d2ccc0; font-size:14.5px; line-height:1.9; }
 .card .highlight{ color:var(--gold); font-weight:800; font-size:19px; display:block; margin:10px 0; font-family:'Orbitron',sans-serif; text-shadow:0 0 12px rgba(255,215,0,0.3); }
 
+/* ✅ LAYER 1 VISION */
+.wip-alert {
+    background: linear-gradient(135deg, rgba(255, 201, 60, 0.12), rgba(255, 140, 0, 0.08));
+    border: 1px solid rgba(255, 201, 60, 0.4);
+    border-radius: var(--r-md);
+    padding: 24px;
+    margin-bottom: 35px;
+    text-align: center;
+    animation: proxy-pulse 3s ease-in-out infinite;
+}
+.wip-title {
+    color: var(--yellow);
+    font-size: 18px;
+    font-weight: 900;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+.layer1-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 35px 0;
+}
+.layer1-feature-card {
+    background: rgba(0,0,0,0.35);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    padding: 28px 24px;
+    text-align: center;
+    transition: all 0.3s var(--ease);
+}
+.layer1-feature-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4), 0 0 20px rgba(255,215,0,0.1);
+}
+.layer1-feature-card h4 {
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-family: 'Orbitron', sans-serif;
+}
+.layer1-feature-card p {
+    color: var(--text-dim);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
 /* ✅ PAINEL DE VERIFICAÇÃO */
 .verification-table-container{ overflow-x:auto; margin-top:30px; border-radius:var(--r-md); border:1px solid var(--border); background:rgba(0,0,0,0.45); }
 .verification-table{ width:100%; border-collapse:collapse; font-family:'Courier New', monospace; font-size:13.5px; min-width:600px; }
@@ -461,7 +511,7 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
     .about-content{ font-size:14.5px; line-height:1.7; }
     .scanner-input-group{ flex-direction:column; }
     .scanner-btn{ width:100%; }
-    .slippage-grid, .price-grid{ grid-template-columns:1fr; }
+    .slippage-grid, .price-grid, .layer1-features{ grid-template-columns:1fr; }
     .rug-alert-title{ font-size:14px; }
 }
 </style>
@@ -577,6 +627,53 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
     </div>
 </div>
 
+<!-- ✅ LAYER 1 VISION -->
+<div class="section" id="layer1-vision">
+    <h2>🚀 The Next Frontier: Shimonay Layer 1</h2>
+    
+    <div class="wip-alert">
+        <div class="wip-title">🚧 Currently Under Construction & Extensive Testing</div>
+        <p style="color: #e6e2da; font-size: 14px; line-height: 1.6;">
+            This is a long-term project. Building a robust, truly decentralized blockchain takes time, and we refuse to rush or compromise on security. 
+            Expect a thorough, multi-phase testing period before the mainnet launch.
+        </p>
+    </div>
+
+    <div class="about-content">
+        <p>
+            The ultimate evolution of Shimonay is a <strong>fully decentralized, community-owned Layer 1 blockchain</strong>, completely independent of the original developer. This network will be an open canvas for the community to build dApps, launch projects, and shape the future of the ecosystem.
+        </p>
+        <p>
+            We are implementing a <strong>Parlia consensus mechanism</strong> targeting a blazing-fast <strong>1-second block time</strong>. Achieving this level of speed while maintaining absolute security and decentralization requires meticulous adjustment, stress-testing, and optimization. We will not cut corners.
+        </p>
+    </div>
+
+    <div class="layer1-features">
+        <div class="layer1-feature-card">
+            <h4>⚡ 1-Second Block Time</h4>
+            <p>Powered by an optimized Parlia consensus mechanism for instant, ultra-low-cost transactions.</p>
+        </div>
+        <div class="layer1-feature-card">
+            <h4>🌐 Open for Builders</h4>
+            <p>A truly decentralized environment where the community can build, deploy, and innovate without restrictions.</p>
+        </div>
+        <div class="layer1-feature-card">
+            <h4>🛡️ Community Validators</h4>
+            <p>The network will be secured by a maximum of <strong>25 to 50 community validators</strong>, ensuring the chain becomes entirely independent of the dev.</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+        <p style="color: var(--gold-dim); margin-bottom: 20px; font-size: 15px;">
+            Explore the ongoing development and add the network to your wallet (Testnet/Devnet phase):
+        </p>
+        <div class="trading-buttons">
+            <a href="https://shimonay.xyz/explorer.html" target="_blank" class="trade-btn">🔍 Block Explorer</a>
+            <a href="https://chainlist.org/chain/77771" target="_blank" class="trade-btn">🔗 Add to Chainlist (ID: 77771)</a>
+        </div>
+    </div>
+</div>
+
 <!-- ✅ PAINEL DE VERIFICAÇÃO -->
 <div class="section">
     <h2>🔍 Command Center: On-Chain Verification</h2>
@@ -644,9 +741,7 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
     </p>
     
     <a href="https://www.mintme.com/token/SHIMONAY" target="_blank" rel="noopener" class="mintme-badge" title="Trade SHIMONAY on MintMe">
-        <!-- Nota: Este é um logo em CSS puro para carregamento instantâneo. Se tiver uma URL de imagem da MintMe, substitua esta div por: <img src="URL_DA_IMAGEM" class="mintme-logo-box" style="object-fit:contain; background:#fff;"> -->
         <div class="mintme-logo-box">M</div>
-        
         <div class="mintme-info">
             <div class="mm-title">MintMe.com ✅</div>
             <div class="mm-sub">Pioneering Social CEX</div>
@@ -709,6 +804,7 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
         <a href="https://www.pinksale.finance/pinklock/bsc/0x550aB515CB19c1447895375C1eEaE9d9a037E5bd" target="_blank">PinkLock</a>
         <a href="https://blockspot.io/coin/shimonay-shimo/" target="_blank" rel="noopener">Blockspot.io ✅</a>
         <a href="https://www.mintme.com/token/SHIMONAY" target="_blank" rel="noopener">MintMe CEX ✅</a>
+        <a href="https://shimonay.xyz/explorer.html" target="_blank" rel="noopener">Layer 1 Explorer 🚀</a>
         <a href="https://x.com/ShimonayToken" target="_blank">X (Twitter)</a>
         <a href="https://t.me/+Bzn5r9XIhyw4YWMx" target="_blank">Telegram</a>
     </div>

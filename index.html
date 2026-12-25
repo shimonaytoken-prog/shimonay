@@ -374,6 +374,37 @@ header p{ color:var(--gold-dim); font-size:clamp(15px,2.5vw,21px); letter-spacin
 .trade-btn{ padding:16px 38px; border-radius:12px; background:linear-gradient(135deg,#ffe066,var(--gold-deep)); color:#1a1400; text-decoration:none; font-weight:800; font-size:15px; transition:all 0.3s var(--ease); box-shadow:0 10px 26px rgba(255,190,0,0.3), inset 0 1px 0 rgba(255,255,255,0.5); border:1px solid rgba(255,255,255,0.25); }
 .trade-btn:hover{ transform:scale(1.05) translateY(-4px); box-shadow:0 16px 40px rgba(255,190,0,0.5); }
 
+/* ✅ MINTME CEX */
+.mintme-section {
+    max-width:800px; margin:80px auto; padding:40px 30px;
+    background:var(--surface); backdrop-filter:var(--glass); -webkit-backdrop-filter:var(--glass);
+    border:1px solid var(--border); border-radius:var(--r-xl); box-shadow:var(--shadow-card);
+    text-align:center; position: relative; overflow: hidden;
+}
+.mintme-section::before {
+    content:''; position:absolute; top:0; left:0; right:0; height:2px;
+    background:linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.mintme-badge {
+    display:inline-flex; align-items:center; justify-content:center; gap:22px; flex-wrap:wrap;
+    text-decoration:none; background:rgba(0,0,0,0.45); border:1px solid var(--border-strong);
+    border-radius:var(--r-md); padding:24px 38px; transition:all 0.3s var(--ease);
+}
+.mintme-badge:hover {
+    transform:translateY(-4px); box-shadow:0 0 30px rgba(255,215,0,0.3); border-color:var(--gold);
+}
+.mintme-logo-box {
+    width:76px; height:76px; border-radius:50%;
+    background:linear-gradient(135deg, #ffd700, #ff8c00);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Orbitron', sans-serif; font-size:36px; font-weight:900; color:#000;
+    border:2px solid var(--gold); box-shadow:0 0 18px rgba(255,215,0,0.45);
+}
+.mintme-info { text-align:left; }
+.mintme-info .mm-title { color:var(--gold); font-size:19px; font-weight:900; letter-spacing:1px; margin-bottom:6px; }
+.mintme-info .mm-sub { color:var(--gold-dim); font-size:11px; text-transform:uppercase; letter-spacing:2px; }
+.mintme-info .mm-cta { color:#fff; font-size:13px; margin-top:10px; font-weight: 600; }
+
 /* ✅ MARKET WIDGET */
 .market-widget-container{ max-width:800px; margin:80px auto; padding:40px 30px; background:var(--surface); backdrop-filter:var(--glass); -webkit-backdrop-filter:var(--glass); border:1px solid var(--border); border-radius:var(--r-xl); box-shadow:var(--shadow-card); text-align:center; }
 
@@ -414,7 +445,7 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
 /* ✅ RESPONSIVE */
 @media (max-width: 768px){
     header{ padding:80px 16px 50px; }
-    .section, .about-section{ padding:40px 22px; margin:60px 16px; }
+    .section, .about-section, .mintme-section{ padding:40px 22px; margin:60px 16px; }
     .stats-grid{ grid-template-columns:repeat(2, 1fr); gap:16px; padding:0 16px; }
     .contract-box{ padding:24px 26px; }
     .manifesto-section{ padding:40px 24px; margin:60px 16px; }
@@ -499,8 +530,6 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
         <a href="https://app.binance.com/uni-qr/cpro/ShimonayToken?l=pt-BR&r=RQNR7OU8&uc=app_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer" class="binance-profile-btn">Visit Official Binance Square Profile</a>
     </div>
 </section>
-
-
 
 <!-- ✅ STATS -->
 <div class="stats-grid">
@@ -596,8 +625,6 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
     </div>
 </div>
 
-
-
 <!-- ✅ TRADING -->
 <div class="trading-section">
     <h2 class="section-title">📈 Trade & Track SHIMONAY</h2>
@@ -607,6 +634,25 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
         <a href="https://www.dextools.io/app/bnb/pair-explorer/0x550ab515cb19c1447895375c1eeae9d9a037e5bd" target="_blank" class="trade-btn">📊 DexTools</a>
         <a href="https://www.geckoterminal.com/bsc/pools/0x550ab515cb19c1447895375c1eeae9d9a037e5bd" target="_blank" class="trade-btn">🦎 GeckoTerminal</a>
     </div>
+</div>
+
+<!-- ✅ MINTME PIONEERING CEX -->
+<div class="mintme-section">
+    <h2 style="margin-bottom:15px; background:linear-gradient(135deg,#ffd700,#ffaa00); -webkit-background-clip:text; -webkit-text-fill-color:transparent; font-size:28px; letter-spacing:2px;">🏆 Pioneering CEX Listing</h2>
+    <p style="color:#aaa; margin-bottom:30px; font-size:15px; max-width: 600px; margin-left: auto; margin-right: auto;">
+        Shimonay ($SHIMO) is proudly listed on <strong style="color:var(--gold);">MintMe</strong>, the pioneering social crypto platform empowering community-driven tokens.
+    </p>
+    
+    <a href="https://www.mintme.com/token/SHIMONAY" target="_blank" rel="noopener" class="mintme-badge" title="Trade SHIMONAY on MintMe">
+        <!-- Nota: Este é um logo em CSS puro para carregamento instantâneo. Se tiver uma URL de imagem da MintMe, substitua esta div por: <img src="URL_DA_IMAGEM" class="mintme-logo-box" style="object-fit:contain; background:#fff;"> -->
+        <div class="mintme-logo-box">M</div>
+        
+        <div class="mintme-info">
+            <div class="mm-title">MintMe.com ✅</div>
+            <div class="mm-sub">Pioneering Social CEX</div>
+            <div class="mm-cta">Trade SHIMO Now →</div>
+        </div>
+    </a>
 </div>
 
 <!-- ✅ MARKET WIDGET -->
@@ -662,6 +708,7 @@ footer a:hover{ text-shadow:0 0 14px rgba(255,215,0,0.6); background:rgba(255,21
         <a href="https://dexscreener.com/bsc/0xCa9F1011b270EEAbfAd0D232dCFAeb781e53d77e" target="_blank">DexScreener</a>
         <a href="https://www.pinksale.finance/pinklock/bsc/0x550aB515CB19c1447895375C1eEaE9d9a037E5bd" target="_blank">PinkLock</a>
         <a href="https://blockspot.io/coin/shimonay-shimo/" target="_blank" rel="noopener">Blockspot.io ✅</a>
+        <a href="https://www.mintme.com/token/SHIMONAY" target="_blank" rel="noopener">MintMe CEX ✅</a>
         <a href="https://x.com/ShimonayToken" target="_blank">X (Twitter)</a>
         <a href="https://t.me/+Bzn5r9XIhyw4YWMx" target="_blank">Telegram</a>
     </div>
@@ -1650,7 +1697,6 @@ async function runScanner() {
 
 window.addEventListener('load', () => { setTimeout(runScanner, 1500); });
 </script>
-
 
 </body>
 </html>
